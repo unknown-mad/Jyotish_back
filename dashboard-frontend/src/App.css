@@ -1,0 +1,281 @@
+/* Page styles */
+.page {
+  max-width: 1200px;
+}
+
+.page h1 {
+  color: #f1f5f9;
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+}
+
+.page-desc {
+  color: #94a3b8;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.page-placeholder {
+  background: rgba(22, 33, 62, 0.6);
+  border: 1px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 3rem;
+  text-align: center;
+  color: #64748b;
+}
+
+/* Dashboard cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: rgba(22, 33, 62, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(233, 69, 96, 0.3);
+}
+
+.card-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.card h3 {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 0 0 0.5rem;
+}
+
+.card-value {
+  color: #f1f5f9;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.connection-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(22, 33, 62, 0.7);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 1.5rem;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.status-dot.ok { background: #22c55e; }
+.status-dot.err { background: #ef4444; }
+.status-dot.pending { background: #64748b; }
+
+/* Buttons & forms */
+.btn-primary {
+  padding: 0.6rem 1.25rem;
+  background: linear-gradient(135deg, #e94560 0%, #c73e54 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary:hover { opacity: 0.9; }
+.btn-sm {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  background: rgba(233, 69, 96, 0.2);
+  color: #e94560;
+  border: 1px solid rgba(233, 69, 96, 0.4);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.form-card, .form-inline input, .form-card input, .form-card select {
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(15, 15, 26, 0.6);
+  color: #f1f5f9;
+  font-size: 0.95rem;
+}
+.form-card { display: flex; flex-direction: column; gap: 0.75rem; }
+.form-card h3, .form-card label { color: #94a3b8; margin: 0; font-size: 0.9rem; }
+.form-inline { display: flex; gap: 0.75rem; align-items: center; }
+.form-inline input { flex: 1; max-width: 200px; }
+.form-actions { display: flex; gap: 0.75rem; margin-top: 0.5rem; }
+.data-table, .table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.data-table th, .data-table td, .table th, .table td { padding: 0.75rem; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.06); }
+.data-table th, .table th { color: #94a3b8; font-weight: 500; }
+.table-wrap { overflow-x: auto; }
+.field-label { display: block; color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.35rem; }
+.input { width: 100%; padding: 0.6rem 0.75rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.12); background: rgba(15,15,26,0.6); color: #f1f5f9; font-size: 1rem; box-sizing: border-box; }
+.input:focus { outline: none; border-color: #e94560; }
+.btn { padding: 0.6rem 1.25rem; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; border: none; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.link { color: #e94560; text-decoration: none; }
+.link:hover { text-decoration: underline; }
+.sidebar-user { margin: 0.25rem 0 0; font-size: 0.8rem; color: #94a3b8; }
+.sidebar-footer { padding: 1rem; border-top: 1px solid rgba(255,255,255,0.08); }
+.btn-logout { width: 100%; padding: 0.6rem; background: transparent; color: #94a3b8; border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+.btn-logout:hover { color: #e94560; border-color: rgba(233,69,96,0.3); }
+
+/* Rashifal page */
+.rashifal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.rashifal-tabs {
+  display: flex;
+  gap: 0.25rem;
+}
+.rashifal-tabs .btn-sm {
+  margin: 0;
+}
+.rashifal-tabs .btn-sm.active {
+  background: linear-gradient(135deg, #e94560 0%, #c73e54 100%);
+  color: #fff;
+  border-color: #e94560;
+}
+.rashifal-filter {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 15, 26, 0.6);
+  color: #f1f5f9;
+  font-size: 0.9rem;
+  min-width: 200px;
+  margin-left: auto;
+}
+.rashifal-week-range {
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #e94560;
+  font-weight: 500;
+}
+.rashifal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+.rashifal-card {
+  cursor: pointer;
+  border-left: 4px solid #e94560;
+  transition: opacity 0.2s;
+}
+.rashifal-card.dimmed {
+  opacity: 0.7;
+}
+.rashifal-card .card-title {
+  color: #e94560;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+.rashifal-card .card-period {
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: capitalize;
+}
+.rashifal-card .card-prediction {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+.rashifal-lucky {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: #64748b;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.rashifal-source {
+  margin: 0.5rem 0 0;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+.rashifal-details {
+  margin: 0;
+}
+.rashifal-detail-block {
+  margin-bottom: 0.75rem;
+}
+.rashifal-detail-block:last-child {
+  margin-bottom: 0;
+}
+.rashifal-detail-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #e94560;
+  margin-bottom: 0.25rem;
+  text-transform: capitalize;
+}
+.rashifal-detail-block .card-prediction {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+.rashifal-list {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+.rashifal-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #64748b;
+  background: rgba(22, 33, 62, 0.5);
+  border-radius: 12px;
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+/* Dashboard rashifal strip */
+.rashifal-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.rashifal-strip-item {
+  padding: 1rem;
+  background: rgba(15, 15, 26, 0.6);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 4px solid #e94560;
+}
+.rashifal-strip-item .sign-name {
+  color: #e94560;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.rashifal-strip-item .sign-prediction {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
